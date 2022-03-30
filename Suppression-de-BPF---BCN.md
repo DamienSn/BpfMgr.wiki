@@ -1,0 +1,2 @@
+Pour supprimer un BPF, sélectionnez le en cliquant sur la case à cocher à sa gauche, puis cliquez sur le bouton "Supprimer la sélection".
+La suppression d'un BPF entraîne la suppression du BCN associé, et son remplacement par le BPF pointé il y a le plus longtemps du département du site supprimé, s'il y en a un.
